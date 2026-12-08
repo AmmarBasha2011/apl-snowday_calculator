@@ -1,0 +1,20 @@
+{
+  "name": "snowday_calculator",
+  "package": "snowday-calculator",
+  "version": "1.0.0",
+  "title": "مكتبة snowday_calculator للغة APL",
+  "description": "مكتبة snowday_calculator للغة APL. كلمات عربية للغة APL تلف حزمة snowday_calculator.",
+  "entry": "snowday_calculator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "snowday-calculator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "snowday_calculator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-snowday_calculator"
+}
